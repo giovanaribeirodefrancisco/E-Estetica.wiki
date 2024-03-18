@@ -10,6 +10,9 @@
 
 ***
 💇‍♀️ [Diagrama de Classe de Domínio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
+
+***
+💅 [Diagrama de Projeto de Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Projeto-de-Classe)
 ***
 
 👩‍💼 Membros:<br>
