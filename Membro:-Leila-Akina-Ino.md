@@ -2,7 +2,7 @@ Contato:
 
 E-mail: leila.kina.ino@gmail.com
 <br>
-LinkedIn: 
+LinkedIn: https://www.linkedin.com/in/akina-ino-461979230/
 
 
 Resumo:
