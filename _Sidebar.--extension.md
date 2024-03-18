@@ -6,8 +6,10 @@
 🏃‍♀️ [Diagrama de Atividades](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Atividade)<br>
 
 ***
-💬 [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
+💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
 
+***
+💇‍♀️ [Diagrama de Classe de Domínio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
 ***
 
 👩‍💼 Membros:<br>
