@@ -22,7 +22,7 @@
 
 👩‍💼 Membros:<br>
 - [Giovana](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Giovana-Ribeiro-de-Francisco) <br>
-- [Leila](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Leila-Akina-Ino<br>
+- [Leila](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Leila-Akina-Ino)<br>
 - [Letícia](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Let%C3%ADcia-Moraes-Gutierrez-de-Oliveira) <br>
 
 ***
