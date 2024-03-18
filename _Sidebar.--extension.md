@@ -13,6 +13,10 @@
 
 ***
 💅 [Diagrama de Projeto de Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Projeto-de-Classe)
+
+***
+Diagrama de Sequência:
+- [Inicial](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Sequencia-Inicial)
 ***
 
 👩‍💼 Membros:<br>
