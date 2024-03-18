@@ -13,3 +13,4 @@
 - [Letícia](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Let%C3%ADcia-Moraes-Gutierrez-de-Oliveira) <br>
 
 ***
+📚 [Sobre](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
