@@ -7,7 +7,7 @@
 ***
 
 👩‍💼 Membros:<br>
-->Giovana <br>
+->[Giovana](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Giovana-Ribeiro-de-Francisco) <br>
 ->[Leila](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membre:-Leila-Akina-Ino)<br>
 ->Letícia <br>
 
