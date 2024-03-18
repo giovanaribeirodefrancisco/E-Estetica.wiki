@@ -4,7 +4,7 @@ LinkedIn:https://www.linkedin.com/in/giovana-ribeiro-de-francisco-2655bb24b/
 
 
 Resumo:
-Sou a Giovana, tenho 19 anos e sou uma estudante comprometida e dedicada do 4° semestre de Ciência da Computação, apaixonada por aprender coisas novas e desafios me estimulam muito. Criatividade, inovação e responsabilidade são três pilares que carrego. Busco minha primeira oportunidade de estágio na área de Front-End para aplicar meus conhecimentos de HTML, CSS e JavaScript, enquanto continuo a desenvolver minhas habilidades técnicas e criativas. 
+Sou a Giovana, tenho 19 anos e sou uma estudante comprometida e dedicada do 5° semestre de Ciência da Computação, apaixonada por aprender coisas novas e desafios me estimulam muito. Criatividade, inovação e responsabilidade são três pilares que carrego. Busco minha primeira oportunidade de estágio na área de Front-End para aplicar meus conhecimentos de HTML, CSS e JavaScript, enquanto continuo a desenvolver minhas habilidades técnicas e criativas. 
 
 Educação:
 Bacharelado em Ciência da Computação | Universidade Presbiteriana Mackenzie SP
