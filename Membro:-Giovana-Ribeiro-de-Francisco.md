@@ -8,7 +8,7 @@ Sou a Giovana, tenho 19 anos e sou uma estudante comprometida e dedicada do 5° 
 
 Educação:
 Bacharelado em Ciência da Computação | Universidade Presbiteriana Mackenzie SP
-Período: Cursando o 4° semestre 
+Período: Cursando o 5° semestre 
 
 Habilidades Técnicas:
 - HTML5, CSS3: Conhecimento básico
