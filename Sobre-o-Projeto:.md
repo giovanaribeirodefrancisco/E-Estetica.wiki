@@ -1,0 +1,2 @@
+Resolvemos criar um projeto sendo um serviço de estética, mais precisamente um tipo de e-service de estética.
+Ele funcionará da seguinte maneira: será um aplicativo de agendamento de serviços de estética e beleza, no qual, oferecerá uma variedade de tratamentos em que os prestadores terão que ir ao lar dos clientes. Ele terá a finalidade de relacionar profissionais de estética, como manicures, massagistas, cabeleireiros, maquiadores e entre outros, a clientes que queiram receber serviços de qualidade no conforto de suas casas.
