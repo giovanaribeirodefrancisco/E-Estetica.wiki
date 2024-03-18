@@ -6,6 +6,9 @@
 🏃‍♀️ [Diagrama de Atividades](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Atividade)<br>
 
 ***
+💬 [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
+
+***
 
 👩‍💼 Membros:<br>
 - [Giovana](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Giovana-Ribeiro-de-Francisco) <br>
