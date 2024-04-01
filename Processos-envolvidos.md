@@ -6,14 +6,15 @@
 
 - Cadastrando o contratante <br>
 
-![Captura de Tela 2024-04-01 às 20 03 37](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/a2837e79-2ac2-40e4-9fc0-bcd95a5acf24)
+![Captura de Tela 2024-04-01 às 20 31 44](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/a59e8f84-d516-4599-b7a2-715dfbfc8e50)
 
 
 *** 
 ### Cadastrar - Prestador
 - Cadastrando o prestador
 
-![Captura de Tela 2024-04-01 às 20 03 46](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/78372836-bb3c-4c29-ad4b-d76504e23842)
+![Captura de Tela 2024-04-01 às 20 31 51](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/556aaf85-1f1c-440f-a81a-26899d393a06)
+
 
 ***
 
