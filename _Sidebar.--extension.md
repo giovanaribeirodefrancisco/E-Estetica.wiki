@@ -3,7 +3,8 @@
 
 ***
 
-🏃‍♀️ [Diagrama de Atividades](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Atividade)<br>
+🏃‍♀️ [Lista de Atividade de Negócio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Lista-de-Atividade-de-Neg%C3%B3cio)<br>
+⏩ [Processos envolvidos]<br>
 
 ***
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
@@ -27,3 +28,5 @@
 
 ***
 📚 [Sobre](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
+
+***
