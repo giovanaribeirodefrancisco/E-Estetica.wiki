@@ -21,14 +21,15 @@
 ### Fazer Reserva
 - Contratante faz uma reserva
 
-![Captura de Tela 2024-04-01 às 20 03 56](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/e238e401-31c0-4697-ae05-5e56397fbd51)
+![Captura de Tela 2024-04-01 às 20 34 35](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/333a0ffc-fe32-49d5-8948-e2dba8a1b62b)
 
 
 ***
 ### Executar Serviço
 - Prestador executa o serviço de uma reserva
 
-![Captura de Tela 2024-04-01 às 20 04 06](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/6d9e5d61-ad13-4904-b431-23f600bb3ee6)
+![Captura de Tela 2024-04-01 às 20 36 30](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/f737229d-63a1-4e4a-b96b-f3e57fb9efe5)
+
 
 ***
 ### Cancelar Reserva - Contratante
