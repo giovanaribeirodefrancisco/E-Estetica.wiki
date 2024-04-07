@@ -10,7 +10,7 @@
 Protótipos<br>
 Solicitar Reserva<br>
 [Cancelar Reserva - Cliente](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))<br>
-Pagamento<br>
+[Pagamento](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Pagamento)<br>
 ***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
