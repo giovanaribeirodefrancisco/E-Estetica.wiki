@@ -1,3 +1,5 @@
+### Feito por Letícia Moraes Gutierrez de Oliveira RA: 10400969
+
 ![Captura de Tela (644)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/04d5721c-a925-4276-a7f1-0bdcab2e1747)
 
 ![Captura de Tela (645)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/e09bc67f-7013-4074-8fe0-140ced9f79e0)
