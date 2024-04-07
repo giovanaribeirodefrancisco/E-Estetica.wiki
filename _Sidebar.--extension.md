@@ -7,8 +7,8 @@
 ⏩ [Processos envolvidos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
 
 ***
-Protótipos<br>
-Solicitar Reserva<br>
+🤖 Protótipos<br><br>
+[Solicitar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Solicitar-Reserva)<br>
 [Cancelar Reserva - Cliente](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))<br>
 [Pagamento](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Pagamento)<br>
 ***
