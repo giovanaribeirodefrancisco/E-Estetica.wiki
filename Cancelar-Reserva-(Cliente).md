@@ -10,5 +10,4 @@
 
 ![Captura de Tela (649)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/e3fbb83b-1116-4b99-a9b8-4f1b2e35ab97)
 
-![Captura de Tela (650)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/70430b62-2aff-4a33-969b-b30f2486a451)
 
