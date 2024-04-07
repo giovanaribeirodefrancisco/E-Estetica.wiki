@@ -7,11 +7,6 @@
 ⏩ [Processos envolvidos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
 
 ***
-🤖 Protótipos<br><br>
-[Solicitar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Solicitar-Reserva)<br>
-[Cancelar Reserva - Cliente](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))<br>
-[Pagamento](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Pagamento)<br>
-***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
 
@@ -36,7 +31,7 @@
 📚 [Sobre](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
 
 ***
-Telas:<br>
+🤖 Protótipos:<br>
 - 📝 [Solicitar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Solicitar-Reserva)
 
 - 🚫 [Cancelar Reserva (Cliente)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))
