@@ -30,9 +30,9 @@
 📚 [Sobre](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Sobre-o-Projeto:)
 
 ***
-📝 [Solicitar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Solicitar-Reserva)
+Telas:<br>
+- 📝 [Solicitar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Solicitar-Reserva)
 
-***
-🚫 [Cancelar Reserva (Cliente)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))
+- 🚫 [Cancelar Reserva (Cliente)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))
 
 ***
