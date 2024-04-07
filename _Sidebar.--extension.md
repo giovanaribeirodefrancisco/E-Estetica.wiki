@@ -7,10 +7,10 @@
 ⏩ [Processos envolvidos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
 
 ***
-Protótipos
-Solicitar Reserva
-Cancelar Reserva - Cliente
-Pagamento
+Protótipos<br>
+Solicitar Reserva<br>
+[Cancelar Reserva - Cliente] (https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))<br>
+Pagamento<br>
 ***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
