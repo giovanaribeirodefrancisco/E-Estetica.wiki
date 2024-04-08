@@ -1,7 +1,7 @@
 ### Feito por Leila Akino Ino     ---RA: 10402951<br>
 
 ***
-- Primeira etapa escolhe a forma de pagamento 
+- Primeira etapa cliente escolhe a forma de pagamento 
 
 ![Captura de Tela (652)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/ed5474fc-d43f-4846-8759-5c32ac28ddbd)
 
