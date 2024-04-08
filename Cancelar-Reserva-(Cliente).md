@@ -1,7 +1,7 @@
 ### Feito por Letícia Moraes Gutierrez de Oliveira---RA: 10400969
 
 ***
-- Primeira etapa cliente vai até reservas e seleciona qual deseja cancelar
+- **Primeira etapa:** Cliente vai até reservas e seleciona qual deseja cancelar
 
 ![Captura de Tela (644)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/04d5721c-a925-4276-a7f1-0bdcab2e1747)
 
@@ -10,12 +10,12 @@
 ![Captura de Tela (646)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/a4c34a12-9071-4a7e-9586-30aecd49d1f3)
 
 ***
-- Segunda etapa cancelamento confirmado
+- **Segunda etapa:** Cancelamento é confirmado
 
 ![Captura de Tela (647)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/615af3b0-e685-4a28-a145-c1c79a71603b)
 
 ***
-- Terceira etapa cliente notificado sobre o reembolso
+- **Terceira etapa:** Cliente notificado sobre o reembolso
 
 ![Captura de Tela (648)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/ac1a2d6a-2cb3-4db3-be22-a1c42f166c58)
 
