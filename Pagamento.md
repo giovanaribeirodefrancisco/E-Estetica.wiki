@@ -15,7 +15,7 @@
 ![Captura de Tela (655)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/78acccea-9d0b-4fe8-9234-b7f4b1803ad9)
 
 ***
-- **Terceira etapa:** Cliente notificado sobre pagamento
+- **Terceira etapa:** Cliente notificado sobre pagamento feito
 
 ![Captura de Tela (656)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/4f8c04c4-d52d-4fc3-86c1-593dfd5f8f82)
 ***
