@@ -16,7 +16,7 @@
 ***
 - **Terceira etapa:** Cliente seleciona o horário e confirma reserva
 
-![Captura de Tela (640)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/5047ec03-ef99-46f8-ad8f-72660ed627a2)
+![Captura de Tela (666)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/c29bc7dc-ea3d-46f3-b161-3f7481fe8544)
 
 ![Captura de Tela (641)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/7845b165-684e-4c01-a310-88f450877a3b)
 
