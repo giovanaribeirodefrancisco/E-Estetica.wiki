@@ -14,6 +14,8 @@
 
 - 💵 [Pagamento](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Pagamento)
 
+- ❗ [Alterar Reserva](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Alterar-Reserva)
+
 ***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
