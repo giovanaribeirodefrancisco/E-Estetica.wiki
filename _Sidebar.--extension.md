@@ -12,6 +12,7 @@
 
 - 🚫 [Cancelar Reserva (Cliente)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Cliente))
 
+- 💵 [Pagamento] (https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Pagamento)
 
 ***
 
