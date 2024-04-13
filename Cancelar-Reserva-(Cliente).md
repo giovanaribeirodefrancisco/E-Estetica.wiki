@@ -7,8 +7,6 @@
 
 ![Captura de Tela (645)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/e09bc67f-7013-4074-8fe0-140ced9f79e0)
 
-![Captura de Tela (670)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/94362cdf-4c92-44c8-8b45-2de99ae64cd9)
-
 ![Captura de Tela (646)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/e59469c2-a9d0-4c3d-aaca-0428c4383af4)
 
 ***
