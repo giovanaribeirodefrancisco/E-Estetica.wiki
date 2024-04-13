@@ -14,6 +14,7 @@
 
 - 🚫 [Cancelar Reserva (Prestador)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Prestador))
 
+- 💼 [Execução do Serviço](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Execu%C3%A7%C3%A3o-Servi%C3%A7o)
 ***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
