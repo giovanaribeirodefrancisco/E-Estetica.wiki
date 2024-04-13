@@ -3,11 +3,14 @@
 ***
 - **Primeira etapa:** Prestador vai até Novos Pedidos e vi até a qual deseja cancelar
 
-![Captura de Tela (721)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/8f922e99-ae2b-4220-97ee-47da7ed0c7cf)
+![Captura de Tela (742)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/c8b2e62b-36ec-4149-95a5-4d03da118df5)
 
 ![Captura de Tela (722)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/4fd2bee7-7686-4c32-a83c-34ee5bfdfdcc)
 
 ![Captura de Tela (723)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/125967e0-103b-4191-b67e-0d2f3449458a)
+
+![Captura de Tela (743)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/a5e283f2-d48b-4cfe-877d-0b291544ab18)
+
 ***
 
 - **Segunda etapa:** Pedido é cancelado
@@ -15,11 +18,11 @@
 ![Captura de Tela (724)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/ad2f3974-8193-42c8-835d-71ee9a144b34)
 ***
 
-- **Terceira etapa:** Prestador é notificado sobre a punição por cancelar
+- **Terceira etapa:** Prestador é notificado sobre cancelar
 
-![Captura de Tela (725)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/5ece79f6-2de9-412c-83aa-1d3291db0c71)
+![Captura de Tela (744)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/1f218fb2-347e-44d2-84d5-4bcc3127ed3a)
 
-![Captura de Tela (726)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/f62506ad-f6a3-4aae-9356-cf03443b40e4)
+![Captura de Tela (745)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/495fa812-8169-4196-87d6-750edad7ae08)
 ***
 
 - **Quarta etapa:** Cliente é notificado sobre o cancelamento e recebe reembolso
