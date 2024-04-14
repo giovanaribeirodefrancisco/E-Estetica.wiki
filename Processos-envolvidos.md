@@ -23,7 +23,8 @@
 ### Fazer Reserva
 - Contratante faz uma reserva
 
-![Captura de Tela 2024-04-13 às 20 05 37](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/0c3b42a0-fdc2-46f5-a35d-c7935619aef6)
+![Captura de Tela 2024-04-14 às 00 09 49](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/b7870b72-bdfc-4641-ae40-e9f50dcd7788)
+
 
 
 ***
@@ -37,7 +38,8 @@
 ### Cancelar Reserva - Contratante
 - Contratante cancela reserva já confirmada
 
-![Captura de Tela 2024-04-13 às 20 03 25](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/4e6bdbb8-3e44-41a8-ac94-9e8d4ecb76e5)
+![Captura de Tela 2024-04-14 às 00 09 57](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/28728e58-6c3b-4945-a1a6-05a0de740e60)
+
 
 
 ***
