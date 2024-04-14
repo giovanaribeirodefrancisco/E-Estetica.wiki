@@ -15,10 +15,10 @@
 ***
 ### Prestador
 - Cadastrar com informações pessoais e serviços prestados
+- Colocar horários disponíveis
 - Confirma reserva
-- Executa serviço 
+- Executar serviço 
 - Cancela reservas
-- Recebe o Pagamento
 - Solicita a confirmação de que o serviço foi concluído
 - Liberar horário
 - Avalia o Contratante
@@ -26,12 +26,17 @@
 
 ***
 ### E-Estética
-- Notifica sobre o cancelamento de reservas
 - Verifica informações de cadastro
 - Cadastra Contratante/Prestador
-- Aplica punições ao Contratante/Prestador pelo cancelamento de reservas
-- Paga o Prestador
-- Dar reembolso por cancelamento 
+- Mostra Lista de prestadores pelo serviço buscado
+- Mostra horários de prestador solicitado
+- Registra Pagamentos
 - Notifica sobre a confirmação da reserva
+- Aplica taxa de cancelamento ao Contratante/Prestador
+- Dar reembolso por cancelamento 
+- Notifica sobre o cancelamento de reservas
+- Paga o Prestador
+- Notifica a solicitação de serviço concluído
+
 
 ***
