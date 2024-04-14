@@ -39,7 +39,9 @@
 ![Captura de Tela (643)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/da2b0b3d-9f42-4407-b0bc-f6b3dcd93ceb)
 
 ***
-- **Quinta etapa (parte 2):** Caso o prestador não confirme
+### Caso o Prestador não confirme
+
+- **Quinta etapa (parte 2):** Cliente recebe reembolso
 
 ![Captura de Tela (708)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/df2c0e00-b237-4d1d-8683-447f05ca5745)
 
