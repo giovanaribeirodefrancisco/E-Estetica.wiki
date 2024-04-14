@@ -18,14 +18,8 @@
 ![Captura de Tela (724)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/ad2f3974-8193-42c8-835d-71ee9a144b34)
 ***
 
-- **Terceira etapa:** Prestador é notificado sobre cancelar
 
-![Captura de Tela (744)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/1f218fb2-347e-44d2-84d5-4bcc3127ed3a)
-
-![Captura de Tela (745)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/495fa812-8169-4196-87d6-750edad7ae08)
-***
-
-- **Quarta etapa:** Cliente é notificado sobre o cancelamento e recebe reembolso
+- **Terceira etapa:** Cliente é notificado sobre o cancelamento e recebe reembolso
 
 ![Captura de Tela (727)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/babac38b-a5a0-4493-a280-15990f4bbead)
 
