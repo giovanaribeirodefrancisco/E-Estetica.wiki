@@ -46,7 +46,8 @@
 ### Cancelar Reserva - Prestador
 - Prestador cancela reserva já confirmada
 
-![Captura de Tela 2024-04-13 às 20 03 30](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/bc78fda3-8ea3-4771-91ae-7d2248583e48)
+![Captura de Tela 2024-04-14 às 00 37 17](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/fe3ea936-7b72-47b9-bc20-eac81f7cb928)
+
 
 
 ***
