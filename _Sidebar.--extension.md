@@ -17,7 +17,7 @@
 - 💼 [Execução do Serviço](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Execu%C3%A7%C3%A3o-Servi%C3%A7o)
 ***
 
-- 🖇️ [Especificação de caso de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso)
+🖇️ [Especificação de caso de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso)
 
 ***
 
