@@ -51,3 +51,8 @@
 
 
 ***
+### Publicar Serviço 
+- Prestador publica um serviço
+
+![image](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/3a8ab5ef-0f10-48a1-8172-f6ae45156156)
+***
