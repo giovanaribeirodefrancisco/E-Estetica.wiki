@@ -54,5 +54,5 @@
 ### Publicar Serviço 
 - Prestador publica um serviço
 
-![image](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/80b766de-2252-4808-8ccb-e04d80f83239)
+![image](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/130491724/19fc1713-03df-4298-8f54-31c896339a29)
 ***
