@@ -20,6 +20,7 @@
 - Executar serviço 
 - Cancela reservas
 - Solicita a confirmação de que o serviço foi concluído
+- Publica um serviço
 - Liberar horário
 - Avalia o Contratante
 
@@ -30,6 +31,7 @@
 - Cadastra Contratante/Prestador
 - Mostra Lista de prestadores pelo serviço buscado
 - Mostra horários de prestador solicitado
+- Mostra serviços que pode adicionar
 - Registra Pagamentos
 - Notifica sobre a confirmação da reserva
 - Aplica taxa de cancelamento ao Contratante/Prestador
