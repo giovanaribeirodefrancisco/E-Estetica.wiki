@@ -21,9 +21,7 @@
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
 
 ***
-💅 [Diagrama de Projeto de Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Projeto-de-Classe)
 
-***
 
 👩‍💼 Membros:<br>
 - [Giovana](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Giovana-Ribeiro-de-Francisco) <br>
