@@ -15,24 +15,14 @@
 - 🚫 [Cancelar Reserva (Prestador)](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Cancelar-Reserva-(Prestador))
 
 - 💼 [Execução do Serviço](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Execu%C3%A7%C3%A3o-Servi%C3%A7o)
-***
-
-📃  [Especificação de caso de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso)
 
 ***
 
 💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
 
 ***
-💇‍♀️ [Diagrama de Classe de Domínio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
-
-***
 💅 [Diagrama de Projeto de Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Projeto-de-Classe)
 
-***
-👍 Diagrama de Sequência:
-- [Inicial](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Sequencia-Inicial)
-- [Final](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Sequencia-Final)
 ***
 
 👩‍💼 Membros:<br>
