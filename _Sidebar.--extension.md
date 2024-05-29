@@ -18,11 +18,6 @@
 
 ***
 
-💆‍♀️ [Diagrama de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Caso-de-Uso)
-
-***
-
-
 👩‍💼 Membros:<br>
 - [Giovana](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Giovana-Ribeiro-de-Francisco) <br>
 - [Leila](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Membro:-Leila-Akina-Ino)<br>
