@@ -1,7 +1,7 @@
 ### Feito por Leila Akina Ino ---RA: 10402951
 
 ***
-- **Primeira etapa:** Prestador vai até Novos Pedidos e vai até a qual deseja cancelar
+- **Primeira etapa:** Prestador vai até Novos Pedidos e vai até o pedido que qual deseja cancelar
 
 ![Captura de Tela (742)](https://github.com/giovanaribeirodefrancisco/E-Estetica/assets/161640729/c8b2e62b-36ec-4149-95a5-4d03da118df5)
 
