@@ -4,6 +4,10 @@
 ***
 
 🏃‍♀️ [Lista de Atividade de Negócio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Lista-de-Atividade-de-Neg%C3%B3cio)<br>
+***
+Diagramas
+📎 [Casos de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/_new)
+
 ⏩ [Processos envolvidos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
 
 ***
