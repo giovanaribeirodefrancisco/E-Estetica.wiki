@@ -4,7 +4,7 @@
 ***
 🏃‍♀️ [Lista de Atividade de Negócio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Lista-de-Atividade-de-Neg%C3%B3cio)<br>
 ***
-Diagramas<br>
+Diagramas:<br>
 📎 [Casos de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-caso-de-uso)<br>
 👍 [Domínio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Dom%C3%ADnio)<br>
 🏛️ [Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Classe)<br>
