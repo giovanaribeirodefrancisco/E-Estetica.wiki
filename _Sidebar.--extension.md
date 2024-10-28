@@ -2,13 +2,21 @@
 <br>🏠 [Home](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki)<br>
 
 ***
-
 🏃‍♀️ [Lista de Atividade de Negócio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Lista-de-Atividade-de-Neg%C3%B3cio)<br>
 ***
 Diagramas<br>
-📎 [Casos de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/_new)
-
-⏩ [Processos envolvidos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
+📎 [Casos de uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-caso-de-uso)<br>
+👍 [Domínio](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Dom%C3%ADnio)<br>
+🏛️ [Classe](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Classe)<br>
+🔢 [Sequência](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
+🖱️ [Componentes](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Diagrama-de-Componentes)<br>
+⏩ [Atividades](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Processos-envolvidos)<br>
+***
+Documentação:<br>
+📦 [TAP - Termo de Abertura](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/TAP-%E2%80%90-Termo-de-Abertura-do-Projeto)<br>
+📜 [Escopo](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Escopo)<br>
+🧾 [Requisitos](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Requisitos)<br>
+⚜️ [Especificação de Caso de Uso](https://github.com/giovanaribeirodefrancisco/E-Estetica/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso)<br>
 
 ***
 🤖 Protótipos:<br>
